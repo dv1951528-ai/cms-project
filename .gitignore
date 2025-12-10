@@ -1,0 +1,46 @@
+# Archivos y carpetas de PHP
+vendor/
+composer.lock
+
+# Archivos de configuración local
+config/db_connect.php
+
+# Uploads y archivos generados
+uploads/*
+!uploads/.gitkeep
+
+# Logs
+*.log
+error_log
+
+# Archivos temporales
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Node modules (si usas npm)
+node_modules/
+
+# Archivos de sesión PHP
+sessions/
+
+# Archivos de backup
+*.bak
+*.backup
+
+# Variables de entorno
+.env
+.env.local

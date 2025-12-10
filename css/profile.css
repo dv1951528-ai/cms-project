@@ -1,0 +1,211 @@
+/* =======================================
+   PROFILE PAGE STYLES - Facebook Style
+   ======================================= */
+
+@import 'variables.css';
+
+.profile-container {
+    min-height: calc(100vh - var(--header-height));
+    background: var(--fb-bg-primary);
+}
+
+/* ========== PROFILE HEADER ========== */
+
+.profile-header {
+    background: var(--fb-bg-secondary);
+    border-bottom: 1px solid var(--fb-border-light);
+}
+
+.cover-photo {
+    height: 400px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.profile-info-section {
+    max-width: 940px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-lg);
+}
+
+.profile-info-container {
+    display: flex;
+    align-items: flex-end;
+    gap: var(--spacing-lg);
+    padding-bottom: var(--spacing-lg);
+    position: relative;
+}
+
+.profile-avatar-wrapper {
+    position: relative;
+    margin-top: -60px;
+}
+
+.profile-avatar {
+    width: 168px;
+    height: 168px;
+    border-radius: 50%;
+    border: 4px solid var(--fb-bg-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+}
+
+.profile-info-main {
+    flex: 1;
+    padding-top: var(--spacing-md);
+}
+
+.profile-name {
+    font-size: var(--font-4xl);
+    font-weight: var(--font-bold);
+    color: var(--fb-text-primary);
+    margin: 0 0 var(--spacing-sm) 0;
+}
+
+.profile-stats {
+    display: flex;
+    gap: var(--spacing-lg);
+    font-size: var(--font-md);
+    color: var(--fb-text-secondary);
+}
+
+.profile-actions {
+    padding-top: var(--spacing-md);
+}
+
+/* ========== PROFILE CONTENT ========== */
+
+.profile-content {
+    max-width: 940px;
+    margin: var(--spacing-lg) auto;
+    padding: 0 var(--spacing-lg);
+    display: grid;
+    grid-template-columns: 360px 1fr;
+    gap: var(--spacing-lg);
+}
+
+/* ========== PROFILE SIDEBAR ========== */
+
+.profile-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.profile-card {
+    background: var(--fb-bg-secondary);
+    border: 1px solid var(--fb-border-light);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+}
+
+.profile-card h3 {
+    font-size: var(--font-xl);
+    font-weight: var(--font-bold);
+    color: var(--fb-text-primary);
+    margin: 0 0 var(--spacing-md) 0;
+}
+
+.profile-bio {
+    font-size: var(--font-md);
+    color: var(--fb-text-primary);
+    line-height: 1.5;
+    margin-bottom: var(--spacing-lg);
+}
+
+.profile-details {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    color: var(--fb-text-secondary);
+    font-size: var(--font-md);
+}
+
+.detail-item svg {
+    flex-shrink: 0;
+    color: var(--fb-text-tertiary);
+}
+
+.detail-item a {
+    color: var(--fb-blue-primary);
+}
+
+/* ========== PROFILE MAIN ========== */
+
+.profile-main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.profile-posts h2 {
+    font-size: var(--font-xl);
+    font-weight: var(--font-bold);
+    color: var(--fb-text-primary);
+    margin: 0 0 var(--spacing-lg) 0;
+}
+
+.empty-state {
+    background: var(--fb-bg-secondary);
+    border: 1px solid var(--fb-border-light);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-3xl);
+    text-align: center;
+}
+
+.empty-state p {
+    font-size: var(--font-lg);
+    color: var(--fb-text-secondary);
+    margin: 0;
+}
+
+/* ========== RESPONSIVE ========== */
+
+@media (max-width: 900px) {
+    .profile-content {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-sidebar {
+        order: 2;
+    }
+
+    .profile-main {
+        order: 1;
+    }
+}
+
+@media (max-width: 640px) {
+    .cover-photo {
+        height: 200px;
+    }
+
+    .profile-avatar {
+        width: 120px;
+        height: 120px;
+    }
+
+    .profile-avatar-wrapper {
+        margin-top: -40px;
+    }
+
+    .profile-name {
+        font-size: var(--font-2xl);
+    }
+
+    .profile-info-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

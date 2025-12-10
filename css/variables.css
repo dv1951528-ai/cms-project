@@ -1,0 +1,228 @@
+/* =======================================
+   CSS VARIABLES - Facebook CMS
+   Sistema completo de colores y tokens de diseño
+   ======================================= */
+
+:root {
+    /* ==================== COLORES PRINCIPALES ==================== */
+    
+    /* Facebook Blue - Color principal */
+    --fb-blue-primary: #2374e1;
+    --fb-blue-hover: #1868d8;
+    --fb-blue-active: #1655be;
+    --fb-blue-light: #e7f3ff;
+    --fb-blue-dark: #154fa0;
+    
+    /* ==================== BACKGROUNDS ==================== */
+    
+    /* Fondos principales */
+    --fb-bg-primary: #18191a;        /* Fondo principal oscuro */
+    --fb-bg-secondary: #242526;      /* Fondo de tarjetas */
+    --fb-bg-elevated: #3a3b3c;       /* Fondo elevado (inputs, buttons) */
+    --fb-bg-overlay: rgba(0, 0, 0, 0.5); /* Overlay para modales */
+    
+    /* Fondos interactivos */
+    --fb-bg-hover: rgba(255, 255, 255, 0.1);
+    --fb-bg-hover-strong: rgba(255, 255, 255, 0.15);
+    --fb-bg-active: rgba(255, 255, 255, 0.2);
+    --fb-bg-selected: rgba(35, 116, 225, 0.2);
+    
+    /* ==================== TEXTOS ==================== */
+    
+    --fb-text-primary: #e4e6eb;      /* Texto principal */
+    --fb-text-secondary: #b0b3b8;    /* Texto secundario */
+    --fb-text-tertiary: #8a8d91;     /* Texto terciario */
+    --fb-text-disabled: #5a5c5e;     /* Texto deshabilitado */
+    --fb-text-link: #2374e1;         /* Enlaces */
+    --fb-text-on-blue: #ffffff;      /* Texto sobre azul */
+    
+    /* ==================== BORDES ==================== */
+    
+    --fb-border-light: #3e4042;      /* Bordes suaves */
+    --fb-border-medium: #4e4f50;     /* Bordes medios */
+    --fb-border-strong: #5e5f60;     /* Bordes fuertes */
+    --fb-border-focus: #2374e1;      /* Borde en focus */
+    
+    /* ==================== COLORES DE ESTADO ==================== */
+    
+    /* Success - Verde */
+    --fb-success: #31a24c;
+    --fb-success-hover: #2a8d42;
+    --fb-success-light: rgba(49, 162, 76, 0.2);
+    
+    /* Error - Rojo */
+    --fb-error: #ed4956;
+    --fb-error-hover: #d4424d;
+    --fb-error-light: rgba(237, 73, 86, 0.2);
+    
+    /* Warning - Amarillo */
+    --fb-warning: #f7b928;
+    --fb-warning-hover: #de9f14;
+    --fb-warning-light: rgba(247, 185, 40, 0.2);
+    
+    /* Info - Azul */
+    --fb-info: #2374e1;
+    --fb-info-hover: #1868d8;
+    --fb-info-light: rgba(35, 116, 225, 0.2);
+    
+    /* ==================== ESTADOS SOCIALES ==================== */
+    
+    --fb-online: #31a24c;            /* Usuario online */
+    --fb-offline: #8a8d91;           /* Usuario offline */
+    --fb-busy: #ed4956;              /* Usuario ocupado */
+    --fb-away: #f7b928;              /* Usuario ausente */
+    
+    /* ==================== GRADIENTES ==================== */
+    
+    /* Gradientes para Stories y elementos destacados */
+    --fb-gradient-blue: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --fb-gradient-pink: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    --fb-gradient-cyan: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    --fb-gradient-green: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+    --fb-gradient-orange: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+    --fb-gradient-purple: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+    
+    /* Gradiente para header premium */
+    --fb-gradient-header: linear-gradient(90deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+    
+    /* ==================== SOMBRAS ==================== */
+    
+    --fb-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.2);
+    --fb-shadow-md: 0 2px 8px rgba(0, 0, 0, 0.3);
+    --fb-shadow-lg: 0 4px 12px rgba(0, 0, 0, 0.4);
+    --fb-shadow-xl: 0 8px 24px rgba(0, 0, 0, 0.5);
+    --fb-shadow-card: 0 2px 4px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.1);
+    
+    /* Sombras de color */
+    --fb-shadow-blue: 0 4px 12px rgba(35, 116, 225, 0.3);
+    --fb-shadow-success: 0 4px 12px rgba(49, 162, 76, 0.3);
+    --fb-shadow-error: 0 4px 12px rgba(237, 73, 86, 0.3);
+    
+    /* ==================== TAMAÑOS Y ESPACIADOS ==================== */
+    
+    /* Espaciados */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 12px;
+    --spacing-lg: 16px;
+    --spacing-xl: 24px;
+    --spacing-2xl: 32px;
+    --spacing-3xl: 48px;
+    
+    /* Border radius */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+    --radius-full: 9999px;
+    
+    /* Tamaños de fuente */
+    --font-xs: 11px;
+    --font-sm: 13px;
+    --font-md: 15px;
+    --font-lg: 17px;
+    --font-xl: 20px;
+    --font-2xl: 24px;
+    --font-3xl: 32px;
+    --font-4xl: 48px;
+    
+    /* Pesos de fuente */
+    --font-normal: 400;
+    --font-medium: 500;
+    --font-semibold: 600;
+    --font-bold: 700;
+    
+    /* ==================== TRANSICIONES ==================== */
+    
+    --transition-fast: 0.15s ease;
+    --transition-normal: 0.2s ease;
+    --transition-slow: 0.3s ease;
+    --transition-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+    
+    /* ==================== Z-INDEX ==================== */
+    
+    --z-dropdown: 1000;
+    --z-sticky: 1020;
+    --z-fixed: 1030;
+    --z-modal-backdrop: 1040;
+    --z-modal: 1050;
+    --z-popover: 1060;
+    --z-tooltip: 1070;
+    
+    /* ==================== DIMENSIONES ==================== */
+    
+    /* Header */
+    --header-height: 56px;
+    
+    /* Sidebar */
+    --sidebar-width: 280px;
+    --sidebar-collapsed-width: 60px;
+    
+    /* Layout */
+    --max-content-width: 680px;
+    --max-page-width: 1920px;
+    
+    /* ==================== COLORES ADICIONALES ==================== */
+    
+    /* Reacciones de Facebook */
+    --reaction-like: #2374e1;
+    --reaction-love: #ed4956;
+    --reaction-haha: #f7b928;
+    --reaction-wow: #f7b928;
+    --reaction-sad: #f7b928;
+    --reaction-angry: #ed4956;
+    
+    /* Badges y notificaciones */
+    --badge-red: #ed4956;
+    --badge-blue: #2374e1;
+    --badge-green: #31a24c;
+    --badge-orange: #f7b928;
+    
+    /* Admin colors */
+    --admin-bg: #1a1d1f;
+    --admin-sidebar: #0f1214;
+    --admin-accent: #667eea;
+}
+
+/* ==================== MODO CLARO (Opcional) ==================== */
+
+[data-theme="light"] {
+    /* Backgrounds */
+    --fb-bg-primary: #f0f2f5;
+    --fb-bg-secondary: #ffffff;
+    --fb-bg-elevated: #f7f8fa;
+    --fb-bg-hover: rgba(0, 0, 0, 0.05);
+    
+    /* Textos */
+    --fb-text-primary: #050505;
+    --fb-text-secondary: #65676b;
+    --fb-text-tertiary: #8a8d91;
+    
+    /* Bordes */
+    --fb-border-light: #e4e6eb;
+    --fb-border-medium: #ced0d4;
+    
+    /* Sombras */
+    --fb-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+    --fb-shadow-md: 0 2px 8px rgba(0, 0, 0, 0.1);
+    --fb-shadow-lg: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ==================== UTILIDADES ==================== */
+
+/* Clases de texto */
+.text-primary { color: var(--fb-text-primary); }
+.text-secondary { color: var(--fb-text-secondary); }
+.text-tertiary { color: var(--fb-text-tertiary); }
+.text-success { color: var(--fb-success); }
+.text-error { color: var(--fb-error); }
+.text-warning { color: var(--fb-warning); }
+.text-blue { color: var(--fb-blue-primary); }
+
+/* Clases de background */
+.bg-primary { background-color: var(--fb-bg-primary); }
+.bg-secondary { background-color: var(--fb-bg-secondary); }
+.bg-elevated { background-color: var(--fb-bg-elevated); }
+.bg-blue { background-color: var(--fb-blue-primary); }
+.bg-success { background-color: var(--fb-success); }
+.bg-error { background-color: var(--fb-error); }
